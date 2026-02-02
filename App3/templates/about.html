@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}About{% endblock %}
+
+{% block content %}
+<h1>About Page</h1>
+
+{% for group, items in about_data.items() %}
+    <h3>{{ group }}</h3>
+    <ul>
+        {% for item in items %}
+            <li>{{ item }}</li>
+        {% endfor %}
+    </ul>
+{% endfor %}
+{% endblock %}

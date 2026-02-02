@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>{% block title %}My Website{% endblock %}</title>
+</head>
+<body>
+    <header>
+        {% block header %}
+        <h1>Welcome!</h1>
+        {% endblock %}
+    </header>
+
+    <main>
+        {% block content %}
+        <p>This is the default content.</p>
+        {% endblock %}
+    </main>
+
+    <footer>
+        {% block footer %}
+        <p>Copyright 2026</p>
+        {% endblock %}
+    </footer>
+</body>
+</html>

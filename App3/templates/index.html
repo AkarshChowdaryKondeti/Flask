@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Home{% endblock %}
+
+{% block content %}
+<h1>This is the main page of {{ value }}</h1>
+<h2>{{ welcome_text }}</h2>
+
+<h3>Featured Services</h3>
+<ul>
+    {% for item in featured_services %}
+        <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+
+<h3>News</h3>
+<ul>
+    {% for item in news %}
+        <li>{{ item }}</li>
+    {% endfor %}
+</ul>
+
+<h3>Testimonials</h3>
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Feedback</th>
+    </tr>
+    {% for item in testimonials %}
+    <tr>
+        <td>{{ item.name }}</td>
+        <td>{{ item.feedback }}</td>
+    </tr>
+    {% endfor %}
+</table>
+{% endblock %}
